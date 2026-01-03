@@ -1,0 +1,23 @@
+{
+  "name": "telegram-life-bot",
+  "version": "1.0.0",
+  "description": "A Telegram bot powered by Cloudflare Workers, Supabase, and OpenAI",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "grammy": "^1.27.0",
+    "@grammyjs/storage-supabase": "^2.4.0",
+    "openai": "^4.28.0",
+    "file-extension": "^4.0.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240512.0",
+    "typescript": "^5.4.5",
+    "wrangler": "^3.57.0"
+  }
+}

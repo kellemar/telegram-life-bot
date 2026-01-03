@@ -1,0 +1,20 @@
+name = "telegram-life-bot"
+main = "src/index.ts"
+compatibility_date = "2024-05-12"
+compatibility_flags = ["nodejs_compat"]
+
+# Environment variables (non-sensitive)
+# Set these via: wrangler secret put SECRET_NAME
+
+# Uncomment and configure for production
+# [env.production]
+# name = "telegram-life-bot-production"
+
+# Optional: Configure custom domain
+# routes = [
+#   { pattern = "bot.yourdomain.com/*", zone_name = "yourdomain.com" }
+# ]
+
+# Optional: Configure Cloudflare AI (if using Workers AI for embeddings)
+# [ai]
+# binding = "AI"
